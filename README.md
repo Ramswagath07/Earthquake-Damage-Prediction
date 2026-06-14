@@ -1,4 +1,9 @@
 # Earthquake-Damage-Prediction
-## Dataset
-The dataset files are large and therefore not included in this repository.
-They were used in Google Colab for analysis and model training.
+## Dataset Information
+
+This project uses two earthquake damage datasets:
+
+1. India_Earthquake_Damage_Dataset.gpkg
+2. Noto_Peninsula_Damage_2_5.gpkg
+
+The Noto Peninsula dataset exceeds GitHub's browser upload limit and was used locally in Google Colab during project development.
